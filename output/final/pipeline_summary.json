@@ -1,0 +1,27 @@
+{
+  "pipeline_execution_date": "2025-12-23T14:30:03.617530",
+  "total_companies": 10500,
+  "total_facilities": 10500,
+  "total_links": 10500,
+  "avg_facilities_per_company": 1.0,
+  "min_facilities_per_company": 1,
+  "max_facilities_per_company": 1,
+  "companies_by_country": {
+    "Morocco": 1500,
+    "Spain": 1500,
+    "Portugal": 1500,
+    "Italy": 1500,
+    "France": 1500,
+    "Greece": 1500,
+    "Malta": 1500
+  },
+  "countries_covered": [
+    "Morocco",
+    "Spain",
+    "Portugal",
+    "Italy",
+    "France",
+    "Greece",
+    "Malta"
+  ]
+}

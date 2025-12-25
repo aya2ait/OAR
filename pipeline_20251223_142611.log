@@ -1,0 +1,38 @@
+2025-12-23 14:26:11,865 - INFO - === Starting OAR Data Pipeline ===
+2025-12-23 14:26:11,865 - INFO - Phase 1: Data Extraction
+2025-12-23 14:26:12,608 - INFO - Starting OAR data extraction
+2025-12-23 14:26:12,609 - INFO - Downloading full OAR dataset...
+2025-12-23 14:26:13,229 - ERROR - Failed to download dataset: 404 Client Error: Not Found for url: https://opensupplyhub.org/api/facilities.csv
+2025-12-23 14:26:13,230 - INFO - Creating sample dataset for demonstration...
+2025-12-23 14:26:13,241 - INFO - Created sample dataset with 350 facilities
+2025-12-23 14:26:13,251 - INFO - Extracted 350 facilities from 7 countries
+2025-12-23 14:26:13,252 - INFO - Raw data saved to data/raw_oar_data.csv
+2025-12-23 14:26:13,253 - INFO - Phase 2: Company Cleaning
+2025-12-23 14:26:13,254 - INFO - Starting company data cleaning
+2025-12-23 14:26:13,289 - INFO - Cleaned 350 companies
+2025-12-23 14:26:13,289 - INFO - Saved to data/cleaned_companies.csv
+2025-12-23 14:26:13,289 - INFO - Phase 3: Facility Processing
+2025-12-23 14:26:13,293 - INFO - Starting facility processing
+2025-12-23 14:26:13,334 - INFO - Processed 350 facilities
+2025-12-23 14:26:13,334 - INFO - Created 350 company-facility links
+2025-12-23 14:26:13,334 - INFO - Phase 4: Relational Structuring
+2025-12-23 14:26:13,338 - INFO - Building relational structure
+2025-12-23 14:26:13,349 - INFO - Total companies: 350
+2025-12-23 14:26:13,351 - INFO - Total facilities: 350
+2025-12-23 14:26:13,351 - INFO - Total links: 350
+2025-12-23 14:26:13,351 - INFO - Avg facilities per company: 1.00
+2025-12-23 14:26:13,352 - INFO - Phase 5: Analytics & Dashboards
+2025-12-23 14:26:14,184 - INFO - Generating analytics
+2025-12-23 14:26:15,214 - INFO - Saved: companies_by_country.png
+2025-12-23 14:26:15,688 - INFO - Saved: facilities_per_company.png
+2025-12-23 14:26:15,688 - INFO - Analytics saved to output/charts
+2025-12-23 14:26:15,689 - INFO - Phase 6: AI Module
+2025-12-23 14:26:15,691 - INFO - Running AI sustainability analysis
+2025-12-23 14:26:15,729 - INFO - Analyzed 350 companies
+2025-12-23 14:26:15,729 - INFO - Found 0 companies with sustainability keywords
+2025-12-23 14:26:15,730 - INFO - Results saved to output/ai_sustainability_analysis.csv
+2025-12-23 14:26:15,731 - INFO - Phase 7: Final Export
+2025-12-23 14:26:15,734 - INFO - Exporting final results
+2025-12-23 14:26:15,755 - INFO - Final datasets exported to output/final
+2025-12-23 14:26:15,755 - INFO - Summary: 350 companies, 350 facilities
+2025-12-23 14:26:15,756 - INFO - === Pipeline Completed Successfully ===

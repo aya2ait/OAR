@@ -1,0 +1,50 @@
+2025-12-23 14:29:55,630 - INFO - === Starting OAR Data Pipeline ===
+2025-12-23 14:29:55,631 - INFO - Phase 1: Data Extraction
+2025-12-23 14:29:56,347 - INFO - Starting OAR data extraction
+2025-12-23 14:29:56,348 - INFO - Fetching data for Morocco
+2025-12-23 14:29:57,021 - WARNING - API access limited for Morocco. Using sample data.
+2025-12-23 14:29:57,022 - INFO - Fetching data for Spain
+2025-12-23 14:29:57,534 - WARNING - API access limited for Spain. Using sample data.
+2025-12-23 14:29:57,534 - INFO - Fetching data for Portugal
+2025-12-23 14:29:57,942 - WARNING - API access limited for Portugal. Using sample data.
+2025-12-23 14:29:57,946 - INFO - Fetching data for Italy
+2025-12-23 14:29:58,356 - WARNING - API access limited for Italy. Using sample data.
+2025-12-23 14:29:58,356 - INFO - Fetching data for France
+2025-12-23 14:29:58,660 - WARNING - API access limited for France. Using sample data.
+2025-12-23 14:29:58,661 - INFO - Fetching data for Greece
+2025-12-23 14:29:58,973 - WARNING - API access limited for Greece. Using sample data.
+2025-12-23 14:29:58,974 - INFO - Fetching data for Malta
+2025-12-23 14:29:59,385 - WARNING - API access limited for Malta. Using sample data.
+2025-12-23 14:29:59,386 - WARNING - Insufficient real data retrieved. Generating sample dataset...
+2025-12-23 14:29:59,405 - INFO - Generated 10500 sample facilities
+2025-12-23 14:29:59,477 - INFO - Extracted 10500 facilities from 7 countries
+2025-12-23 14:29:59,477 - INFO - Raw data saved to data/raw_oar_data.csv
+2025-12-23 14:29:59,487 - INFO - Phase 2: Company Cleaning
+2025-12-23 14:29:59,488 - INFO - Starting company data cleaning
+2025-12-23 14:30:00,140 - INFO - Cleaned 10500 companies
+2025-12-23 14:30:00,141 - INFO - Saved to data/cleaned_companies.csv
+2025-12-23 14:30:00,143 - INFO - Phase 3: Facility Processing
+2025-12-23 14:30:00,144 - INFO - Starting facility processing
+2025-12-23 14:30:00,995 - INFO - Processed 10500 facilities
+2025-12-23 14:30:00,996 - INFO - Created 10500 company-facility links
+2025-12-23 14:30:01,001 - INFO - Phase 4: Relational Structuring
+2025-12-23 14:30:01,001 - INFO - Building relational structure
+2025-12-23 14:30:01,086 - INFO - Total companies: 10500
+2025-12-23 14:30:01,086 - INFO - Total facilities: 10500
+2025-12-23 14:30:01,087 - INFO - Total links: 10500
+2025-12-23 14:30:01,087 - INFO - Avg facilities per company: 1.00
+2025-12-23 14:30:01,089 - INFO - Phase 5: Analytics & Dashboards
+2025-12-23 14:30:01,504 - INFO - Generating analytics
+2025-12-23 14:30:02,097 - INFO - Saved: companies_by_country.png
+2025-12-23 14:30:02,526 - INFO - Saved: facilities_per_company.png
+2025-12-23 14:30:02,527 - INFO - Analytics saved to output/charts
+2025-12-23 14:30:02,529 - INFO - Phase 6: AI Module
+2025-12-23 14:30:02,530 - INFO - Running AI sustainability analysis
+2025-12-23 14:30:03,487 - INFO - Analyzed 10500 companies
+2025-12-23 14:30:03,487 - INFO - Found 0 companies with sustainability keywords
+2025-12-23 14:30:03,487 - INFO - Results saved to output/ai_sustainability_analysis.csv
+2025-12-23 14:30:03,488 - INFO - Phase 7: Final Export
+2025-12-23 14:30:03,489 - INFO - Exporting final results
+2025-12-23 14:30:03,619 - INFO - Final datasets exported to output/final
+2025-12-23 14:30:03,619 - INFO - Summary: 10500 companies, 10500 facilities
+2025-12-23 14:30:03,622 - INFO - === Pipeline Completed Successfully ===

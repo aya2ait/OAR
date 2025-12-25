@@ -1,0 +1,32 @@
+
+OAR DATA PIPELINE - EXECUTION SUMMARY
+==================================================
+
+Execution Date: 2025-12-23T14:30:03.617530
+
+DATASET STATISTICS
+------------------
+Total Companies: 10500
+Total Facilities: 10500
+Total Company-Facility Links: 10500
+
+FACILITY DISTRIBUTION
+--------------------
+Average Facilities per Company: 1.0
+Min Facilities per Company: 1
+Max Facilities per Company: 1
+
+GEOGRAPHIC COVERAGE
+------------------
+Countries: Morocco, Spain, Portugal, Italy, France, Greece, Malta
+
+Companies by Country:
+  - Morocco: 1500
+  - Spain: 1500
+  - Portugal: 1500
+  - Italy: 1500
+  - France: 1500
+  - Greece: 1500
+  - Malta: 1500
+
+==================================================

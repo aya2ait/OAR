@@ -1,0 +1,45 @@
+2025-12-23 14:24:57,735 - INFO - === Starting OAR Data Pipeline ===
+2025-12-23 14:24:57,736 - INFO - Phase 1: Data Extraction
+2025-12-23 14:25:01,843 - INFO - Starting OAR data extraction
+2025-12-23 14:25:01,843 - INFO - Fetching data for Morocco
+2025-12-23 14:25:03,093 - ERROR - Error fetching Morocco page 1: 401 Client Error: Unauthorized for url: https://opensupplyhub.org/api/facilities/?page=1&countries=Morocco&pageSize=50
+2025-12-23 14:25:03,095 - INFO - Fetching data for Spain
+2025-12-23 14:25:03,335 - ERROR - Error fetching Spain page 1: 401 Client Error: Unauthorized for url: https://opensupplyhub.org/api/facilities/?page=1&countries=Spain&pageSize=50
+2025-12-23 14:25:03,337 - INFO - Fetching data for Portugal
+2025-12-23 14:25:04,316 - ERROR - Error fetching Portugal page 1: 401 Client Error: Unauthorized for url: https://opensupplyhub.org/api/facilities/?page=1&countries=Portugal&pageSize=50
+2025-12-23 14:25:04,317 - INFO - Fetching data for Italy
+2025-12-23 14:25:04,548 - ERROR - Error fetching Italy page 1: 401 Client Error: Unauthorized for url: https://opensupplyhub.org/api/facilities/?page=1&countries=Italy&pageSize=50
+2025-12-23 14:25:04,549 - INFO - Fetching data for France
+2025-12-23 14:25:04,752 - ERROR - Error fetching France page 1: 401 Client Error: Unauthorized for url: https://opensupplyhub.org/api/facilities/?page=1&countries=France&pageSize=50
+2025-12-23 14:25:04,753 - INFO - Fetching data for Greece
+2025-12-23 14:25:04,971 - ERROR - Error fetching Greece page 1: 401 Client Error: Unauthorized for url: https://opensupplyhub.org/api/facilities/?page=1&countries=Greece&pageSize=50
+2025-12-23 14:25:04,971 - INFO - Fetching data for Malta
+2025-12-23 14:25:05,149 - ERROR - Error fetching Malta page 1: 401 Client Error: Unauthorized for url: https://opensupplyhub.org/api/facilities/?page=1&countries=Malta&pageSize=50
+2025-12-23 14:25:05,155 - INFO - Extracted 0 facilities from 7 countries
+2025-12-23 14:25:05,156 - INFO - Raw data saved to data/raw_oar_data.csv
+2025-12-23 14:25:05,157 - INFO - Phase 2: Company Cleaning
+2025-12-23 14:25:05,160 - INFO - Starting company data cleaning
+2025-12-23 14:25:05,161 - ERROR - Pipeline failed: No columns to parse from file
+Traceback (most recent call last):
+  File "C:\Users\ayaas\OneDrive\Desktop\OAR_EDITION\main.py", line 28, in main
+    clean_companies.clean_company_data()
+  File "C:\Users\ayaas\OneDrive\Desktop\OAR_EDITION\clean_companies.py", line 41, in clean_company_data
+    df = pd.read_csv(INPUT_FILE)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ayaas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ayaas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ayaas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ayaas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\parsers\readers.py", line 1898, in _make_engine
+    return mapping[engine](f, **self.options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ayaas\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\parsers\c_parser_wrapper.py", line 93, in __init__
+    self._reader = parsers.TextReader(src, **kwds)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "parsers.pyx", line 581, in pandas._libs.parsers.TextReader.__cinit__
+pandas.errors.EmptyDataError: No columns to parse from file
